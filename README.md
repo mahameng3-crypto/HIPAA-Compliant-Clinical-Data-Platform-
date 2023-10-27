@@ -1,4 +1,4 @@
-# Snowflake Data Engineering Pipeline with PySpark, Airflow, dbt, and Streamlit
+# HIPAA-Compliant Clinical Data Platform
 
 <p align="center">
   <img src="https://img.shields.io/badge/PySpark-3.0+-blue.svg">
